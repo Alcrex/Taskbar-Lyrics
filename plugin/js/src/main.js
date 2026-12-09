@@ -40,7 +40,9 @@ new class {
                 "Arial",
                 "Times New Roman",
                 "Consolas",
-                "MiSans"
+                "MiSans",
+                "Anthropic Mono Variable",
+                "Noto Serif SC"
             ];
             if (!supportedFonts.includes(config.font_family)) {
                 config.font_family = supportedFonts[0];
@@ -88,7 +90,9 @@ new class {
                 "Arial",
                 "Times New Roman",
                 "Consolas",
-                "MiSans"
+                "MiSans",
+                "Anthropic Mono Variable",
+                "Noto Serif SC"
             ], config.font_family, value => {
                 config.font_family = value;
                 updateConfig();
